@@ -1,6 +1,7 @@
-MERN AI Flow App
+##  MERN AI Flow App
 
 A full-stack MERN application that allows users to enter a promotional message and see it processed through an AI flow, with results reflected live in an online store preview. Messages are processed via an AI API and can be saved to the database.
+
 ---
 ## Tech Stack
 
@@ -75,23 +76,3 @@ npm run dev
 Frontend runs at:
 http://localhost:5173
 
-## API Endpoints
-- POST /api/ask-ai
-
-Sends user prompt to AI and returns generated response.
-{
-  "prompt": "Sale 50% Off"
-}
-
-{
-  "answer": "Big News! Enjoy 50% Off Storewide..."
-}
-
-- POST /api/save
-
-Saves prompt and AI response to MongoDB.
-
-{
-  "prompt": "Sale 50% Off",
-  "response": "Big News! Enjoy 50% Off..."
-}
